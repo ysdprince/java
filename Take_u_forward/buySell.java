@@ -55,6 +55,7 @@
 // Fun Fact 2
 // The same pattern helps analyze historical price data, estimate missed gains, and compare investment opportunities where only one trade is allowed.
 
+
 package Take_u_forward;
 class Solution {
     public int stockBuySell(int arr[],int n) {
