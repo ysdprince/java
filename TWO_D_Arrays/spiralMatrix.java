@@ -10,7 +10,6 @@ public class spiralMatrix {
             // top side
             for(int j=startingColumn; j<=endingColumn; j++){
                 System.out.println(matrix[startingRow]);
-
             }
         }
     }
